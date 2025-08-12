@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Curriculum Vitae</title>
+    <style>
+        /* Font dan warna dasar */
+        body {
+            font-family: 'Segoe UI', Tahoma, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f8f9fa;
+            color: #333;
+        }
+
+        /* Header dengan gradasi */
+        header {
+            background: linear-gradient(135deg, #007BFF, #0056b3);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        /* Navigasi */
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin-top: 10px;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s;
+        }
+        nav ul li a:hover {
+            color: #ffdd57;
+        }
+
+        /* Container */
+        .container {
+            width: 85%;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            margin-top: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        /* Foto profil */
+        img.profile {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            display: block;
+            margin: auto;
+            border: 5px solid #007BFF;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        h2 {
+            text-align: center;
+            color: #007BFF;
+        }
+        h3 {
+            color: #444;
+            margin-top: 20px;
+        }
+
+        /* Tabel skill */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+        }
+        table th, table td {
+            padding: 10px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+        table th {
+            background-color: #f1f1f1;
+        }
+
+        /* Portofolio */
+        .portfolio {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .portfolio div {
+            background: #fdfdfd;
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .portfolio div:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+        }
+        .portfolio img {
+            width: 100%;
+            border-radius: 8px;
+        }
+
+        /* Footer */
+        footer {
+            text-align: center;
+            margin-top: 30px;
+            padding: 15px;
+            background: linear-gradient(135deg, #007BFF, #0056b3);
+            color: white;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Curriculum Vitae</h1>
+    <nav>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portofolio">Portofolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<div class="container" id="about">
+    <img src="KINGSGARAGACOR.jpg" alt="Foto Profil" class="profile">
+    <h2>ELSPRIGARA</h2>
+    <h3 style="text-align: center;">PETANI MUDA </h3>
+
+    <p style="text-align: center;">
+        Saya bisa bertani menanam sayur daun dan saya juga bisa berjualan dari hasil bertani
+         <br> "PEJUANG RUPIAH"
+    </p>
+
+    <h3>Skill</h3>
+    <table>
+        <tr><th>merawat tanaman sayur</th><td>80%</td></tr>
+        <tr><th>memanen sayur </th><td>80%</td></tr>
+        <tr><th>menjual sayur dari hasil dari bertani sendiri</th><td>100%</td></tr>
+        <tr><th>saya bisa menarik pembeli supaya membeli sayur saya</th><td>85%</td></tr>
+
+    </table>
+
+    <h3>Education</h3>
+    <p><b>University of swis</b><br>
+    pertanian | Feb 2012- sep 2014</p>
+
+    <p><b>University Of prance</b><br>
+    petani sukses  | Jun 2015 - ags 2016</p>
+
+    <p><b>University king Of indonesia</b><br>
+    petani termuda  | jun 2017 - jul 2021</p>
+</div>
+
+<div class="container" id="portofolio">
+    <h2>Portofolio</h2>
+    <div class="portfolio">
+        <div>
+            <img src="PETANI.jpg">
+<p> memanen sawi manis</p>
+        </div>
+        <div>
+            <img src="PETANI SELADA.jpg">
+            <p>Tanaman SELADA</p>
+        </div>
+        <div>
+            <img src="KANGKONG.jpg">
+            <p>Tanaman KANGKONG</p>
+        </div>
+    </div>
+</div>
+
+<div class="container" id="contact">
+    <h2>Social Media</h2>
+    <table>
+        <tr><th>Facebook</th><td><a href="#">@garakelzero</a></td></tr>
+        <tr><th>Instagram</th><td><a href="#">@gara_2_1</a></td></tr>
+
+    </table>
+
+    <h2>Address</h2>
+    <p><b>Home Address:</b> 123 Anywhere St., Any City, State, Country 12345</p>
+    <p><b>Office Address:</b> 123 Anywhere St., Any City, State, Country 12345</p>
+</div>
+
+<footer>
+    <p>Copyright © 2021</p>
+</footer>
+
+</body>
+</html>
